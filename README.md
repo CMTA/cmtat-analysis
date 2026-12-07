@@ -39,7 +39,7 @@ Older releases are kept in `EVM/archive/` for reference only (see below).
 
 ### EVM archive
 
-Older CMTAT releases, to compare with or trace the history of a behaviour. They are not the main releases: use `EVM/CMTAT` or `EVM/CMTAT-v3.0.0` instead.
+Older CMTAT and RuleEngine releases, to compare with or trace the history of a behaviour. They are not the main releases: use `EVM/CMTAT` or `EVM/CMTAT-v3.0.0` instead.
 
 | Path | Repository | Version |
 | --- | --- | --- |
@@ -47,6 +47,7 @@ Older CMTAT releases, to compare with or trace the history of a behaviour. They 
 | `EVM/archive/CMTAT-v3.1.0` | [CMTA/CMTAT](https://github.com/CMTA/CMTAT) | v3.1.0 |
 | `EVM/archive/CMTAT-v2.3.0` | [CMTA/CMTAT](https://github.com/CMTA/CMTAT) | v2.3.0 |
 | `EVM/archive/CMTAT-v1.0` | [CMTA/CMTAT](https://github.com/CMTA/CMTAT) | 1.0 |
+| `EVM/archive/RuleEngine-v1.0.2.1` | [CMTA/RuleEngine](https://github.com/CMTA/RuleEngine) | v1.0.2.1 |
 
 ### CMTAT-EXTEND
 
