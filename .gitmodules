@@ -67,3 +67,9 @@
 [submodule "EVM/archive/CMTAT-v1.0"]
 	path = EVM/archive/CMTAT-v1.0
 	url = https://github.com/CMTA/CMTAT
+[submodule "EVM/cross-chain-bridge/CMTAT-CCIP"]
+	path = EVM/cross-chain-bridge/CMTAT-CCIP
+	url = https://github.com/CMTA/CMTAT-CCIP
+[submodule "EVM/cross-chain-bridge/CMTAT-LayerZero"]
+	path = EVM/cross-chain-bridge/CMTAT-LayerZero
+	url = https://github.com/CMTA/CMTAT-LayerZero

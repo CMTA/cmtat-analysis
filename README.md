@@ -66,6 +66,13 @@ Older CMTAT releases, to compare with or trace the history of a behaviour. They 
 | `EVM/utility/IncomeVault` | [CMTA/IncomeVault](https://github.com/CMTA/IncomeVault) | v2.0.0-rc0 |
 | `EVM/utility/SnapshotEngine` | [CMTA/SnapshotEngine](https://github.com/CMTA/SnapshotEngine) | v0.5.0 |
 
+### EVM cross-chain bridges
+
+| Path | Repository | Version |
+| --- | --- | --- |
+| `EVM/cross-chain-bridge/CMTAT-CCIP` | [CMTA/CMTAT-CCIP](https://github.com/CMTA/CMTAT-CCIP) | no tag (`c4f946d`) |
+| `EVM/cross-chain-bridge/CMTAT-LayerZero` | [CMTA/CMTAT-LayerZero](https://github.com/CMTA/CMTAT-LayerZero) | v0.2.0+1 |
+
 ### Confidentiality
 
 | Path | Repository | Version |
