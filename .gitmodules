@@ -76,3 +76,6 @@
 [submodule "EVM/archive/RuleEngine-v1.0.2.1"]
 	path = EVM/archive/RuleEngine-v1.0.2.1
 	url = https://github.com/CMTA/RuleEngine
+[submodule "EVM/archive/RuleEngine-v2.0.5"]
+	path = EVM/archive/RuleEngine-v2.0.5
+	url = https://github.com/CMTA/RuleEngine

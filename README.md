@@ -47,6 +47,7 @@ Older CMTAT and RuleEngine releases, to compare with or trace the history of a b
 | `EVM/archive/CMTAT-v3.1.0` | [CMTA/CMTAT](https://github.com/CMTA/CMTAT) | v3.1.0 |
 | `EVM/archive/CMTAT-v2.3.0` | [CMTA/CMTAT](https://github.com/CMTA/CMTAT) | v2.3.0 |
 | `EVM/archive/CMTAT-v1.0` | [CMTA/CMTAT](https://github.com/CMTA/CMTAT) | 1.0 |
+| `EVM/archive/RuleEngine-v2.0.5` | [CMTA/RuleEngine](https://github.com/CMTA/RuleEngine) | v2.0.5 |
 | `EVM/archive/RuleEngine-v1.0.2.1` | [CMTA/RuleEngine](https://github.com/CMTA/RuleEngine) | v1.0.2.1 |
 
 ### CMTAT-EXTEND
