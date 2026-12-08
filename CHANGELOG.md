@@ -6,8 +6,9 @@ This repository holds no code of its own. It gathers the CMTA repositories as gi
 
 Versions are `MAJOR.MINOR`.
 
-- **MAJOR**: the layout changes in a way that breaks paths: a folder or group is renamed or moved, or a submodule or document is removed. Links, notes and scripts that point into the workspace must then be updated.
-- **MINOR**: everything else: a repository or document is added, a submodule is moved to another release or commit, the README is corrected.
+- **MAJOR**: there is no criterion for a major version for the moment, so versions stay at `0.x`. The criterion will be defined here when one is needed.
+- **MINOR**: every change: a repository or document is added or removed, a submodule is moved to another release or commit, a folder is renamed or moved, the README is corrected.
+  - A change that breaks paths, such as a folder renamed or moved or a submodule removed, is marked `Breaking` in its entry, because links, notes and scripts that point into the workspace must then be updated.
 
 ## Change types
 
@@ -15,6 +16,7 @@ Versions are `MAJOR.MINOR`.
 - `Changed`: a submodule moved to another pin, written `old → new`; a folder renamed or moved.
 - `Removed`: a submodule or document taken out.
 - `Documentation`: changes to the README or to this file only.
+- `Breaking`: a mark added to an entry of any type when it breaks paths into the workspace.
 
 Each entry names the path, the repository and the pin, as in the README tables.
 
@@ -29,22 +31,11 @@ Each entry names the path, the repository and the pin, as in the README tables.
 
 ## Unreleased
 
-### Added
-
-- `EVM/standard/ERCs`: ethereum/ERCs, no tag, commit `f082e1c`. The official repository of the Ethereum ERCs, for the text of the standards CMTAT implements, in a new group "EVM standards".
-- `blockchain/standard/CIPs`: cardano-foundation/CIPs, no tag, commit `86167ea`. The official repository of the Cardano Improvement Proposals, for CIP-113, CIP-68 and the other standards the Cardano contracts rely on.
-- `blockchain/standard/solana-improvement-documents`: solana-foundation/solana-improvement-documents, no tag, commit `1974773`. The Solana Improvement Documents, which cover the protocol rather than the token programs.
-- `blockchain/standard/solana-token-2022`: solana-program/token-2022, pinned to the program release `program@v12.0.0`. The Token-2022 program, whose extensions CMTAT-Solana builds on.
-
-### Documentation
-
-- README: `blockchain/CMTAT-Solana` is described as the CMTAT specification for Solana, with its PDF, since it contains no program code.
-
 ## [0.1] - 2026-12-08
 
 ### Summary
 
-First recorded version. The workspace holds 28 submodules in five groups, an archive of older CMTAT and RuleEngine releases, and six CMTA standard documents. The two main CMTAT releases are v3.3.0, the latest, and v3.0.0, the latest audited one.
+First recorded version. The workspace holds 32 submodules: the CMTA repositories in five groups, an archive of older CMTAT and RuleEngine releases, and the standards repositories of Ethereum, Cardano and Solana. It also holds six CMTA standard documents. The two main CMTAT releases are v3.3.0, the latest, and v3.0.0, the latest audited one.
 
 ### Added
 
@@ -89,11 +80,18 @@ Confidentiality:
 Other blockchains:
 
 - `blockchain/CMTAT-Cardano`: CMTA/CMTAT-Cardano v0.2.0.
-- `blockchain/CMTAT-Solana`: CMTA/CMTAT-Solana v1.0.0.
+- `blockchain/CMTAT-Solana`: CMTA/CMTAT-Solana v1.0.0, the CMTAT specification for Solana, with its PDF; it contains no program code.
 - `blockchain/CMTAT-Tezos-FA2`: CMTA/CMTAT-Tezos-FA2 v1.0+1.
 - `blockchain/cpt-rwa-ch-cmta-reference`: CMTA/cpt-rwa-ch-cmta-reference, no tag, commit `aec81d6`.
   - The Cardano contract set recognised by the CMTA Expert Committee on 6 October 2026 as a Recognized Smart Contract for tokenized shares.
   - The recognised commit is `36cc71b`, release 1.0.0. The pinned commit adds only documentation after it, and its `plutus.json` has the recognised SHA-256.
+
+Standards of the target blockchains, the text the CMTA implementations are checked against:
+
+- `EVM/standard/ERCs`: ethereum/ERCs, no tag, commit `f082e1c`. The official repository of the Ethereum ERCs, in its own group "EVM standards".
+- `blockchain/standard/CIPs`: cardano-foundation/CIPs, no tag, commit `86167ea`. The Cardano Improvement Proposals, among them CIP-113 and CIP-68, which the Cardano contracts rely on.
+- `blockchain/standard/solana-improvement-documents`: solana-foundation/solana-improvement-documents, no tag, commit `1974773`. The Solana Improvement Documents, which cover the protocol rather than the token programs.
+- `blockchain/standard/solana-token-2022`: solana-program/token-2022, pinned to the program release `program@v12.0.0`. The Token-2022 program, whose extensions CMTAT-Solana builds on.
 
 Documents, in `cmta_document/`:
 
