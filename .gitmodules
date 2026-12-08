@@ -82,3 +82,15 @@
 [submodule "blockchain/cpt-rwa-ch-cmta-reference"]
 	path = blockchain/cpt-rwa-ch-cmta-reference
 	url = https://github.com/CMTA/cpt-rwa-ch-cmta-reference
+[submodule "EVM/standard/ERCs"]
+	path = EVM/standard/ERCs
+	url = https://github.com/ethereum/ERCs
+[submodule "blockchain/standard/CIPs"]
+	path = blockchain/standard/CIPs
+	url = https://github.com/cardano-foundation/CIPs
+[submodule "blockchain/standard/solana-improvement-documents"]
+	path = blockchain/standard/solana-improvement-documents
+	url = https://github.com/solana-foundation/solana-improvement-documents
+[submodule "blockchain/standard/solana-token-2022"]
+	path = blockchain/standard/solana-token-2022
+	url = https://github.com/solana-program/token-2022
