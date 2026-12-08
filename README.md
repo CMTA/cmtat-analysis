@@ -90,6 +90,9 @@ Older CMTAT and RuleEngine releases, to compare with or trace the history of a b
 | `blockchain/CMTAT-Cardano` | [CMTA/CMTAT-Cardano](https://github.com/CMTA/CMTAT-Cardano) | v0.2.0 |
 | `blockchain/CMTAT-Solana` | [CMTA/CMTAT-Solana](https://github.com/CMTA/CMTAT-Solana) | v1.0.0 |
 | `blockchain/CMTAT-Tezos-FA2` | [CMTA/CMTAT-Tezos-FA2](https://github.com/CMTA/CMTAT-Tezos-FA2) | v1.0+1 |
+| `blockchain/cpt-rwa-ch-cmta-reference` | [CMTA/cpt-rwa-ch-cmta-reference](https://github.com/CMTA/cpt-rwa-ch-cmta-reference) | no tag (`aec81d6`) |
+
+`blockchain/cpt-rwa-ch-cmta-reference` is the Cardano contract set (Aiken, Plutus V3, built on CIP-113) recognised by the CMTA Expert Committee on 6 October 2026 as a Recognized Smart Contract for tokenized shares. The recognised commit is `36cc71b`, release 1.0.0. The pinned commit `aec81d6` only adds documentation after it: the README and the signed decision in `documents/certification/`. The scripts are the same, and `plutus.json` has the recognised SHA-256 `3ecc7061…f8c48e`.
 
 ## CMTA standard documents
 
@@ -97,6 +100,15 @@ The CMTA standard PDFs are available in [`EVM/CMTAT-equivalency-assessment/doc/`
 
 - `cmtat-framework-functional-specifications-june-2026.pdf`: CMTAT framework functional specifications (June 2026)
 - `cmta-standard-for-the-tokenization-of-debt-instruments-using-distributed-ledger-technology-may-2025.pdf`: CMTA standard for the tokenization of debt instruments (May 2025)
+
+Other CMTA standards are in [`cmta_document/`](cmta_document/):
+
+| File | Document | Version |
+| --- | --- | --- |
+| [`cmta-standard-for-the-tokenization-of-equity-securities-en.pdf`](cmta_document/cmta-standard-for-the-tokenization-of-equity-securities-en.pdf) | Standard for the tokenization of shares of Swiss corporations using DLT | September 12, 2024 (adopted December 2021, modified October 2022) |
+| [`cmta-digital-assets-custody-standard-dacs-en-approved-1st-may-2025.pdf`](cmta_document/cmta-digital-assets-custody-standard-dacs-en-approved-1st-may-2025.pdf) | Digital Assets Custody Standard (DACS) | May 2025 (adopted October 2020, updated March 2023) |
+| [`cmta-digital-assets-aml-standards-for-issuers-final-10-september-2024.pdf`](cmta_document/cmta-digital-assets-aml-standards-for-issuers-final-10-september-2024.pdf) | Digital Assets AML Standards for Issuers | September 2024 |
+| [`cmta-digital-assets-aml-standards-for-financial-intermediaries-10-september-2024.pdf`](cmta_document/cmta-digital-assets-aml-standards-for-financial-intermediaries-10-september-2024.pdf) | Digital Assets AML Standards for Financial Intermediaries | September 2024 |
 
 ## Updating a submodule
 

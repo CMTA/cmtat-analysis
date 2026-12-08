@@ -79,3 +79,6 @@
 [submodule "EVM/archive/RuleEngine-v2.0.5"]
 	path = EVM/archive/RuleEngine-v2.0.5
 	url = https://github.com/CMTA/RuleEngine
+[submodule "blockchain/cpt-rwa-ch-cmta-reference"]
+	path = blockchain/cpt-rwa-ch-cmta-reference
+	url = https://github.com/CMTA/cpt-rwa-ch-cmta-reference
